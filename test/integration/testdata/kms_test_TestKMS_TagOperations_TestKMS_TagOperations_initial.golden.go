@@ -1,6 +1,11 @@
 {
   "NextMarker": null,
-  "Tags": [],
+  "Tags": [
+    {
+      "TagKey": "Env",
+      "TagValue": "test"
+    }
+  ],
   "Truncated": false,
   "ResultMetadata": {}
 }
