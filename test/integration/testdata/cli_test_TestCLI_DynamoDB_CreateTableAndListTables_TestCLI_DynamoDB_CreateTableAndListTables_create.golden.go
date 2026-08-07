@@ -12,7 +12,7 @@
       "BillingMode": "PAY_PER_REQUEST",
       "LastUpdateToPayPerRequestDateTime": null
     },
-    "CreationDateTime": "2026-08-06T07:46:54Z",
+    "CreationDateTime": "2026-08-07T03:58:42Z",
     "DeletionProtectionEnabled": false,
     "GlobalSecondaryIndexes": null,
     "GlobalTableSettingsReplicationMode": "",
@@ -36,8 +36,11 @@
     "SSEDescription": null,
     "StreamSpecification": null,
     "TableArn": "arn:aws:dynamodb:us-east-1:000000000000:table/test-cli-dynamodb-table",
-    "TableClassSummary": null,
-    "TableId": "e7f9cc35-d043-4a4a-844a-d4e55ddd7e08",
+    "TableClassSummary": {
+      "LastUpdateDateTime": "2026-08-07T03:58:42Z",
+      "TableClass": "STANDARD"
+    },
+    "TableId": "3f296e46-1101-4df5-84ff-8615daa5b6cf",
     "TableName": "test-cli-dynamodb-table",
     "TableSizeBytes": 0,
     "TableStatus": "ACTIVE",
