@@ -1,6 +1,6 @@
 {
   "Distribution": {
-    "ARN": "arn:aws:cloudfront::000000000000:distribution/E589517f4-ea37",
+    "ARN": "arn:aws:cloudfront::000000000000:distribution/E8cfe6115-8a09",
     "DistributionConfig": {
       "CallerReference": "test-update-distribution",
       "Comment": "Updated comment",
@@ -88,7 +88,12 @@
       "DefaultRootObject": null,
       "HttpVersion": "http2",
       "IsIPV6Enabled": null,
-      "Logging": null,
+      "Logging": {
+        "Bucket": "",
+        "Enabled": false,
+        "IncludeCookies": false,
+        "Prefix": ""
+      },
       "OriginGroups": {
         "Quantity": 0,
         "Items": null
@@ -109,10 +114,10 @@
       "ViewerMtlsConfig": null,
       "WebACLId": null
     },
-    "DomainName": "E589517f4-ea37.cloudfront.net",
-    "Id": "E589517f4-ea37",
+    "DomainName": "E8cfe6115-8a09.cloudfront.net",
+    "Id": "E8cfe6115-8a09",
     "InProgressInvalidationBatches": null,
-    "LastModifiedTime": "2026-10-05T16:22:06+09:00",
+    "LastModifiedTime": "2026-10-08T07:28:45+09:00",
     "Status": "Deployed",
     "ActiveTrustedKeyGroups": {
       "Enabled": false,
@@ -126,6 +131,6 @@
     },
     "AliasICPRecordals": null
   },
-  "ETag": "Ea0c30fa9-da70-418f-abad-04e0a62f",
+  "ETag": "Ed5b68445-c6fa-4f02-87bc-17d93d9d",
   "ResultMetadata": {}
 }
